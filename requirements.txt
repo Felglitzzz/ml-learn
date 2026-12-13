@@ -1,2 +1,5 @@
 numpy
 matplotlib
+ipykernel
+ipywidgets
+torch
